@@ -152,7 +152,7 @@ def get_list(headers, body):
 
 @app.route('/messages', methods=['GET'])
 def get_messages(headers, body):
-    return json_response({"messages": peer.drain_inbox_messages()}, 200)
+    return json_response({"messages": peer.get_message_history()}, 200)
 
 # -------- Peer APIs --------
 
